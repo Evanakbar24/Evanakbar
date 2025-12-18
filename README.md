@@ -64,5 +64,3 @@
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Evanakbar24/Evanakbar24/output/pacman-contribution-graph.svg">
 </picture>
 
-###
-# Evanakbar
